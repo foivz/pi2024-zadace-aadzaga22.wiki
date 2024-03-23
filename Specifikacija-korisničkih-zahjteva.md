@@ -136,7 +136,7 @@ U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim p
 * FZ – 8 - Sustav će omogućiti ulozi “menadžer” kreiranje izvještaja 
 
 # 4. Nefunkcionalni zahtjevi
-## Izgled softvera
+## 4.1. Izgled softvera
 NFZ-1 – Sustav će pratiti formalan i korporativni stil grafičkog sučelja.
 ## 4.2.	Izvođenje softvera i okruženje
 NFZ-2 – Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
