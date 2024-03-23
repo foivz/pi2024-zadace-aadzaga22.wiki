@@ -30,3 +30,9 @@ _Tablica 1._
 2. Dokument opisa problemske domene
 3. Zakon o održivom gospodarenju otpadom
 4. Opća uredba o zaštiti podataka (GDPR)
+
+## 1.5.	Struktura dokumenta
+* **U poglavlju 2**  "EcoRecycle Manager"stavljamo u kontekst i opisujemo interakciju s korisnicima ali i drugim sustavima, softverskim rješenjima, hardverom, i komunikacijskim tehnologijama. Opisujemo osnovne funkcije softvera, karakteristike korisnika, ograničenja te pretpostavke i ovisnosti. 
+* **U poglavlju 3** definiramo funkcionalne zahtjeve za "EcoRecycle Manager" na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve. 
+* **U poglavlju 4** definiramo nefunkcionalne zahtjeve za "EcoRecycle Manager" koje dizajneri i programeri trebaju uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa.
+* **U poglavlju 5** Vizualiziramo značajke interakcije između krajnjeg korisnika i softvera "EcoRecycle Manager"  kroz skice zaslona
