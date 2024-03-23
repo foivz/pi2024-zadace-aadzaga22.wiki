@@ -18,3 +18,10 @@ Staklo|2500|10%
 Metal|1500|5%
 
 _Tablica 1._ 
+
+## 1.3.	Definicije, akronimi i skraćenice
+**„EcoRecycle Manager“** - Naziv softverskog rješenja za upravljanje recikliranjem i kapacitetima skladišta, namijenjenog centrima za recikliranje u gradu Varaždinu
+**Reciklabilni materijali** - Materijali koji se mogu ponovno obraditi i pretvoriti u nove proizvode, uključujući papir, plastiku, staklo i metal
+**Kapacitet skladišta** - Maksimalna količina materijala koju skladište može sigurno i efikasno sadržavati
+**Kritično stanje zaliha** - Predefinirani postotak kapaciteta skladišta ispod kojeg se količina dostupnog materijala smatra nedovoljnom
+
