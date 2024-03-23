@@ -49,3 +49,13 @@ _Tablica 1._
 * Generiranje Izvještaja
 * Upravljanje Kritičnim Stanjem Zaliha
 ## 2.3.	Karakteristike korisnika
+Aplikacija "EcoRecycle Manager" namijenjena je za korištenje radnicima u centrima za recikliranje. Postoje dvije uloge radnik i menadžer. Menadžeri imaju veća prava i više funkcija od radnika. Radnik ima mogućnosti evidentiranja dostupnih materijala, rezervacije te praćenje recikliranih materijala. Uloga menadžer ima mogućnosti generiranja izvještaja te izmjeni podataka. Svaki korisnik se mora prijaviti vlastitim korisničkim imenom i lozinkom kako bi se znalo koji je korisnik unio ili ažurirao podatke.  Svi korisnici softvera imaju osnovnu razinu računalne i tehničke pismenosti. 
+## 2.4.	Ograničenja
+S obzirom na obradu i pohranu osobnih podataka korisnika, "EcoRecycle Manager" mora biti u potpunoj usklađenosti s Općom uredbom o zaštiti podataka (GDPR). S obzirom na potrebu za pristupom softveru računala postoji potreba za optimizacijom performansi i kompatibilnosti s ograničenim resursima, kao što su memorija i procesorska snaga. S obzirom na važnost procesa recikliranja za okoliš, "EcoRecycle Manager" mora osigurati visoku razinu pouzdanosti i dostupnosti. To može zahtijevati korištenje specifičnih programskih praksi, standarda, alata za modeliranje i testiranje kako bi se osiguralo bez prekidno funkcioniranje aplikacije.
+## 2.5.	Pretpostavke i ovisnosti
+
+U procesu razvoja softverskog rješenja "EcoRecycle Manager", nekoliko je pretpostavki i otvorenih pitanja čiji bi naknadni ishodi mogli značajno utjecati na zahtjeve specificirane u ovom dokumentu. Pretpostavka je da će trenutno korištene tehnološke platforme, operacijski sustavi i DMBS-ovi ostati stabilni i podržani tijekom razvojnog ciklusa softvera. Promjene ili zastarijevanje ovih tehnologija mogli bi zahtijevati znatne prilagodbe. Pretpostavlja se da trenutne lokalne i EU regulative koje utječu na upravljanje otpadom i zaštitu podataka (poput GDPR-a) neće doživjeti značajne promjene u bliskoj budućnosti. Također postavlja se i pitanje postoji li vjerojatnost promjene zakonskih regulativa koje bi mogle utjecati na procese upravljanja otpadom i recikliranja te kakav bi bio utjecaj na softverske zahtjeve? Tijekom izrade softverskog rješenja ne očekuju se takve izmjene koje bi izazvale promjene na razini softverskih zahtjeva. 
+## 2.6.	Ostalo
+Nema potrebe za elaboracijom dodatnih aspekata.
+
+# 3. Funkcionalni zahtjevi
