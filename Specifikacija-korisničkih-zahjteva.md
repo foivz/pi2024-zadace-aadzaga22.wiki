@@ -36,3 +36,16 @@ _Tablica 1._
 * **U poglavlju 3** definiramo funkcionalne zahtjeve za "EcoRecycle Manager" na onoj razini detalja koja je dovoljna dizajnerima i programerima da započnu sa osmišljavanjem i implementacijom rješenja, te testerima da osmisle testne slučajeve
 * **U poglavlju 4** definiramo nefunkcionalne zahtjeve za "EcoRecycle Manager" koje dizajneri i programeri trebaju uzeti u obzir prilikom osmišljavanja arhitekture, odabira implementacijskih tehnologija i pristupa
 * **U poglavlju 5** Vizualiziramo značajke interakcije između krajnjeg korisnika i softvera "EcoRecycle Manager"  kroz skice zaslona
+
+# 2. OPĆENITI OPIS
+## 2.1.	Perspektiva proizvoda
+"EcoRecycle Manager" je dizajniran kao samostalno softversko rješenje namijenjeno upravljanju recikliranjem i kapacitetima skladišta u centrima za recikliranje, s posebnim naglaskom na grad Varaždin. Softversko rješenje bi trebalo sadržavati klijentsku aplikaciju koja će se izvoditi na računalnu krajnjeg korisnika. Baza podataka će biti centralizirana zbog potrebe dijeljenja informacija između centara za recikliranje."EcoRecycle Manager" mora biti usklađen s EU regulativama o upravljanju otpadom i recikliranjem. Softver će biti dizajniran za kompatibilnost s najčešće korištenim operacijskim sustavima, Windows 10 i 11.
+## 2.2.	Funkcije proizvoda
+"EcoRecycle Manager" treba sadržavati sljedeće glavne funkcije:
+* Evidencija Reciklabilnih Materijala
+* Upravljanje Rezervacijama
+* Praćenje Procesa Recikliranja
+* Statističke podatke o kupljenim materijalima
+* Generiranje Izvještaja
+* Upravljanje Kritičnim Stanjem Zaliha
+## 2.3.	Karakteristike korisnika
