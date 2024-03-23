@@ -59,3 +59,8 @@ U procesu razvoja softverskog rješenja "EcoRecycle Manager", nekoliko je pretpo
 Nema potrebe za elaboracijom dodatnih aspekata.
 
 # 3. Funkcionalni zahtjevi
+
+| First Header  | - |
+| First Header  | - |
+| Content Cell  | - |
+| Content Cell  | - |
