@@ -62,8 +62,24 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 | Identifikator | FZ-1 |
 | --- | --- |
-| **Zahtjev** | Sustav će omogućiti pristup samo autentificiranim korisnicima. |
+| **Zahtjev** | Sustav će omogućiti pristup samo prijavljenim korisnicima. |
 | **Obrazloženje** | EcoRecycle Manager mora ograničiti pristup važnim podatcima samo zaposlenicima firme. |
 | **Način provjere** | Zaposlenici dobivaju vlastito korisničke podatke, korisničko ime i lozinku s se prijavljuju u sustav. Klikom na “prijava se” korisnik se prijavljuje u sustav sa svojom ulogom “radnik” ili “menadžer”. |
+| **Prioritet [1-5]** | 1 |
+| **Izvor/Porijeklo** | Grad Varaždin |
+
+| Identifikator | FZ-2 |
+| --- | --- |
+| **Zahtjev** | Sustav će omogućiti prikaz evidencije trenutno dostupnih materijala  |
+| **Obrazloženje** | Funkcija prikaza evidencije trenutno dostupnih materijala ključna je za efikasno upravljanje resursima unutar reciklažnog dvorišta. Omogućava brzu identifikaciju i pristup informacijama o dostupnim materijalima, što je temelj za optimizaciju procesa recikliranja. Pruža temelj za informirano odlučivanje, omogućavajući menadžmentu i operativnom osoblju da bolje planiraju potrebe za nabavom i upotrebu materijala.Također se poveća i transparentnost u procesu recikliranja.  |
+| **Način provjere** | Popis evidencije trenutno dostupnih materijala dostupan je svakom korisniku koji se uspješno prijavi.  |
+| **Prioritet [1-5]** | 1 |
+| **Izvor/Porijeklo** | Grad Varaždin |
+
+| Identifikator | FZ-3 |
+| --- | --- |
+| **Zahtjev** | Sustav će omogućiti ulozi “menadžer” definiranje informacija o kapacitetu i cijenama   |
+| **Obrazloženje** | Radi moguće promjene cijena, nužno je postojanje korigiranja cijena. Također u slučaju proširenja/smanjenja kapaciteta mora postojati opciju dostupna samo ulozi “menadžer” s kojom bi to bilo moguće izmijeniti.   |
+| **Način provjere** | Klikom na “ažuriraj cijene” otvara se mogućnost unosa novih cijena, isto vrijedi i za kapacitete.   |
 | **Prioritet [1-5]** | 1 |
 | **Izvor/Porijeklo** | Grad Varaždin |
