@@ -60,7 +60,10 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 # 3. Funkcionalni zahtjevi
 
-First Header|-|ime
-First Header|-|prezime
-Content Cell|-|oov
-Content Cell|-|ono
+| Identifikator | FZ-1 |
+| --- | --- |
+| **Zahtjev** | Sustav će omogućiti pristup samo autentificiranim korisnicima. |
+| **Obrazloženje** | EcoRecycle Manager mora ograničiti pristup važnim podatcima samo zaposlenicima firme. |
+| **Način provjere** | Zaposlenici dobivaju vlastito korisničke podatke, korisničko ime i lozinku s se prijavljuju u sustav. Klikom na “prijava se” korisnik se prijavljuje u sustav sa svojom ulogom “radnik” ili “menadžer”. |
+| **Prioritet [1-5]** | 1 |
+| **Izvor/Porijeklo** | Grad Varaždin |
