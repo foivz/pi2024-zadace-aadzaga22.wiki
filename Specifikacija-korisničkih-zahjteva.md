@@ -123,3 +123,23 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Način provjere** | Funkcionalnost je dostupna samo ulozi “menadžer”. Na sučelju “Evidencija primljenih materijala u skladištu” postoji kartica “Generiraj izvješće”, klikom na nju otvara se poseban prozor u kojem je ponuđeno generiranje izvješće prema raznim filterima kao što su vrsta materijala.  |
 | **Prioritet [1-5]** | 1 |
 | **Izvor/Porijeklo** | Grad Varaždin |
+
+## 3.1.	Dinamika realizacije zahtjeva (engl. Apportioning of requirements)
+U inicijalnoj verziji softvera biti će realizirani samo zahtjevi sa najvećim prioritetom. To uključuje:
+* FZ – 1 - Sustav će omogućiti pristup samo autentificiranim korisnicima.
+* FZ – 2 - Sustav će omogućiti prikaz evidencije trenutno dostupnih materijala 
+* FZ – 3 - Sustav će omogućiti ulozi “menadžer” definiranje informacija o kapacitetu i cijenama 
+* FZ – 4 - Sustav će omogućiti evidenciju primljenih materijala u skladište 
+* FZ – 5 - Sustav će omogućiti ispis statistike skladišta  
+* FZ – 6 - Sustav će omogućiti kreiranje novih transakcija  
+* FZ – 7 - Sustav će omogućiti popis svih rezervacija  
+* FZ – 8 - Sustav će omogućiti ulozi “menadžer” kreiranje izvještaja 
+
+# 4. Nefunkcionalni zahtjevi
+## Izgled softvera
+NFZ-1 – Sustav će pratiti formalan i korporativni stil grafičkog sučelja.
+## 4.2.	Izvođenje softvera i okruženje
+NFZ-2 – Sustav treba raditi na računalima s instaliranim Windows 10 ili novijim operacijskim sustavom.
+## 4.3.	Ostalo
+Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
+# 5.	Skice zaslona
