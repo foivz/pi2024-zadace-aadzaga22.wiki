@@ -1,3 +1,4 @@
-# UVOD
-## UVOD2
-### UVOD3
+# Uvod
+## Svrha
+Svrha ovog dokumenta je pružiti detaljan pregled funkcionalnih i nefunkcionalnih zahtjeva softverskog rješenja namijenjenog upravljanju recikliranjem i kapacitetima za grad Varaždin. Specifikacija zahtjeva je izrađena na temelju inicijalnih korisničkih zahtjeva dostavljenih od strane grada Varaždina. Dokument je namijenjen kao osnovni dokument koji će koristiti sve zainteresirane strane uključene u razvoj, testiranje, održavanje i evaluaciju softvera. To uključuje programere, dizajnere, testere, menadžere, grad Varaždin kao investitora te same korisnike. Sama struktura dokumenta temelji se na predlošku definiranom u dokumentu IEEE 830-1998 Recommended Practice for Software Requirements Specifications. 
+## Opseg
