@@ -71,7 +71,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Identifikator | FZ-2 |
 | --- | --- |
 | **Zahtjev** | Sustav će omogućiti prikaz evidencije trenutno dostupnih materijala  |
-| **Obrazloženje** | Funkcija prikaza evidencije trenutno dostupnih materijala ključna je za efikasno upravljanje resursima unutar reciklažnog dvorišta. Omogućava brzu identifikaciju i pristup informacijama o dostupnim materijalima, što je temelj za optimizaciju procesa recikliranja. Pruža temelj za informirano odlučivanje, omogućavajući menadžmentu i operativnom osoblju da bolje planiraju potrebe za nabavom i upotrebu materijala.Također se poveća i transparentnost u procesu recikliranja.  |
+| **Obrazloženje** | Funkcija prikaza evidencije trenutno dostupnih materijala ključna je za efikasno upravljanje resursima unutar reciklažnog dvorišta. Omogućava brzu identifikaciju i pristup informacijama o dostupnim materijalima, što je temelj za optimizaciju procesa recikliranja. Pruža temelj za informirano odlučivanje, omogućavajući menadžmentu i operativnom osoblju da bolje planiraju potrebe za nabavom i upotrebu materijala. Također se poveća i transparentnost u procesu recikliranja.  |
 | **Način provjere** | Popis evidencije trenutno dostupnih materijala dostupan je svakom korisniku koji se uspješno prijavi.  |
 | **Prioritet [1-5]** | 1 |
 | **Izvor/Porijeklo** | Grad Varaždin |
@@ -81,5 +81,45 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | **Zahtjev** | Sustav će omogućiti ulozi “menadžer” definiranje informacija o kapacitetu i cijenama   |
 | **Obrazloženje** | Radi moguće promjene cijena, nužno je postojanje korigiranja cijena. Također u slučaju proširenja/smanjenja kapaciteta mora postojati opciju dostupna samo ulozi “menadžer” s kojom bi to bilo moguće izmijeniti.   |
 | **Način provjere** | Klikom na “ažuriraj cijene” otvara se mogućnost unosa novih cijena, isto vrijedi i za kapacitete.   |
+| **Prioritet [1-5]** | 1 |
+| **Izvor/Porijeklo** | Grad Varaždin |
+
+| Identifikator | FZ-4 |
+| --- | --- |
+| **Zahtjev** | Sustav će omogućiti evidenciju primljenih materijala u skladište    |
+| **Obrazloženje** | Funkcija evidencije primljenih materijala u skladište je temeljni zahtjev za reciklažna dvorišta. Omogućavanje precizne i ažurirane evidencije ulaznih materijala ključno je za učinkovito upravljanje zalihama, omogućujući organizacijama da prate količine, vrste i status svih materijala od trenutka njihovog prijema.   |
+| **Način provjere** | Sučelje “Evidencija primljenih materijala u skladištu” otključano je za sve prijavljene korisnike.   |
+| **Prioritet [1-5]** | 1 |
+| **Izvor/Porijeklo** | Grad Varaždin |
+
+| Identifikator | FZ-5 |
+| --- | --- |
+| **Zahtjev** | Sustav će omogućiti ispis statistike skladišta      |
+| **Obrazloženje** | Funkcionalnost ispisa statistike skladišta u sustavu reciklažnih dvorišta, neophodna je za pružanje dubinskog uvida u operacije skladištenja i upravljanje zalihama. Statistika će obuhvaćati materijali koji su neobrađeni, materijali koji su u obradi, rezervirani materijali, dostupni materijali te sve to ukupno kako bi se znalo koliko točno kojeg materijala ima u skladištu.   |
+| **Način provjere** | Na sučelju “Evidencija primljenih materijala u skladištu” postoji kartica “Statistika”, klikom na nju otvara se poseban prozor koji prikazuje statuse materijala i njihovu količinu.     |
+| **Prioritet [1-5]** | 1 |
+| **Izvor/Porijeklo** | Grad Varaždin |
+
+| Identifikator | FZ-6 |
+| --- | --- |
+| **Zahtjev** | Sustav će omogućiti kreiranje novih transakcija  |
+| **Obrazloženje** | Transakcija može biti ili kupovina materijala ili rezervacija. Neophodno je dodati ovu funkcionalnost kako bi sustav evidencije skladišta bio u potpunosti funkcional. |
+| **Način provjere** | Na sučelju “Evidencija primljenih materijala u skladištu” postoji kartica “Nova transakcija”, klikom na nju otvara se poseban prozor koji prikazuje podatke koje zaposlenik mora unesti kako bi dodao novu transakciju.    |
+| **Prioritet [1-5]** | 1 |
+| **Izvor/Porijeklo** | Grad Varaždin |
+
+| Identifikator | FZ-7 |
+| --- | --- |
+| **Zahtjev** | Sustav će omogućiti popis svih rezervacija    |
+| **Obrazloženje** | Popis svih rezervacija je nužan kako bi zaposlenik znao koliko je materijala već rezervirano. S tim podatkom znao bi koliko jos materijala može biti rezervirano.  |
+| **Način provjere** | Na sučelju “Evidencija primljenih materijala u skladištu” postoji kartica “Popis rezervacija”, klikom na nju otvara se poseban prozor koji prikazuje podatke o svim aktivnim rezervacijama.    |
+| **Prioritet [1-5]** | 1 |
+| **Izvor/Porijeklo** | Grad Varaždin |
+
+| Identifikator | FZ-8 |
+| --- | --- |
+| **Zahtjev** | Sustav će omogućiti ulozi “menadžer” kreiranje izvještaja   |
+| **Obrazloženje** | Pružanje mogućnosti za kreiranje izvještaja omogućuje menadžerima pristup relevantnim podacima potrebnim za informirano donošenje odluka.  |
+| **Način provjere** | Funkcionalnost je dostupna samo ulozi “menadžer”. Na sučelju “Evidencija primljenih materijala u skladištu” postoji kartica “Generiraj izvješće”, klikom na nju otvara se poseban prozor u kojem je ponuđeno generiranje izvješće prema raznim filterima kao što su vrsta materijala.  |
 | **Prioritet [1-5]** | 1 |
 | **Izvor/Porijeklo** | Grad Varaždin |
