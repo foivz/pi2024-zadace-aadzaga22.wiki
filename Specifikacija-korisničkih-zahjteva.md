@@ -25,3 +25,8 @@ _Tablica 1._
 * **Kapacitet skladišta** - Maksimalna količina materijala koju skladište može sigurno i efikasno sadržavati
 * **Kritično stanje zaliha** - Predefinirani postotak kapaciteta skladišta ispod kojeg se količina dostupnog materijala smatra nedovoljnom
 
+## 1.4.	Reference
+1. “830-1998 - IEEE Recommended Practice for Software Requirements Specifications.” IEEE, 1998. [Online]. Available: http://ieeexplore.ieee.org/servlet/opac?punumber=5841 
+2. Dokument opisa problemske domene
+3. Zakon o održivom gospodarenju otpadom
+4. Opća uredba o zaštiti podataka (GDPR)
