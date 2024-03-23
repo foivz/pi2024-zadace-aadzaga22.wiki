@@ -1,4 +1,11 @@
-# Uvod
-## Svrha
+# 1. Uvod
+## 1.1 Svrha
 Svrha ovog dokumenta je pružiti detaljan pregled funkcionalnih i nefunkcionalnih zahtjeva softverskog rješenja namijenjenog upravljanju recikliranjem i kapacitetima za grad Varaždin. Specifikacija zahtjeva je izrađena na temelju inicijalnih korisničkih zahtjeva dostavljenih od strane grada Varaždina. Dokument je namijenjen kao osnovni dokument koji će koristiti sve zainteresirane strane uključene u razvoj, testiranje, održavanje i evaluaciju softvera. To uključuje programere, dizajnere, testere, menadžere, grad Varaždin kao investitora te same korisnike. Sama struktura dokumenta temelji se na predlošku definiranom u dokumentu IEEE 830-1998 Recommended Practice for Software Requirements Specifications. 
-## Opseg
+## 1.2 Opseg
+Softver će se baviti problematikom učinkovitog upravljanja recikliranjem i kapacitetima u centrima za recikliranje. Rješenje je usmjereno na grad Varaždin, s ciljem optimizacije procesa recikliranja materijala kao što su papir, plastika, staklo i metal. Aplikacija je namijenjena za korištenje radnicima u centrima za recikliranje. Softver će se upotrebljavati u operativnim aktivnostima centara za recikliranje, pružajući alate za evidenciju dostupnih reciklabilnih materijala, rezervacije, praćenje recikliranih materijala i generiranje izvještaja Softversko rješenje nosi naziv "EcoRecycle Manager", verzija 1.0. Ovaj naziv će se koristiti u ostatku dokumenta za referenciranje softvera. EcoRecycle Manager potpuno je novo softversko rješenje, razvijeno specifično za potrebe grada Varaždina i njegovih centara za recikliranje. Softver će raditi:
+•	Evidencija i ažuriranje informacija o dostupnim reciklabilnim materijalima
+•	Omogućavanje rezervacija za reciklabilne materijale
+•	Praćenje procesa recikliranja 
+•	Statističke podatke o kupljenim materijalima
+•	Generiranje detaljnih izvještaja 
+•	Upozoravanje kada materijal padne ispod kritičnog stanja zaliha (vidi Tablica 1)
