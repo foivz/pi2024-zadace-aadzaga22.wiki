@@ -143,4 +143,4 @@ NFZ-2 – Sustav treba raditi na računalima s instaliranim Windows 10 ili novij
 ## 4.3.	Ostalo
 Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 # 5.	Skice zaslona
-[![opis slike](Documentation/LOG IN PAGE.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/LOG%20IN%20PAGE.png)
+[![opis slike](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/LOG%20IN%20PAGE.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/LOG%20IN%20PAGE.png)
