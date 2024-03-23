@@ -60,7 +60,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 
 # 3. Funkcionalni zahtjevi
 
-| First Header  | - |
-| First Header  | - |
-| Content Cell  | - |
-| Content Cell  | - |
+First Header  | - | ime
+First Header  | - | prezime
+Content Cell  | - | oov
+Content Cell  | - | ono
