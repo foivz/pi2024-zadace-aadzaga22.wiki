@@ -147,3 +147,16 @@ Nema identificiranih dodatnih nefunkcionalnih zahtjeva.
 
 [![opis slike](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/evidencija%20dostupnih%20materijala%20RADNIK.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/evidencija%20dostupnih%20materijala%20RADNIK.png)
 
+[![opis slike](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/evidencija%20dostupnih%20materijala%20MENAD%C5%BDER.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/evidencija%20dostupnih%20materijala%20MENAD%C5%BDER.png)
+
+[![opis slike](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/evidencija%20primljenih%20materijala%20u%20skladi%C5%A1te%20RADNIK.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/evidencija%20primljenih%20materijala%20u%20skladi%C5%A1te%20RADNIK.png)
+
+[![opis slike](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/evidencija%20primljenih%20materijala%20u%20skladi%C5%A1te%20MENAD%C5%BDER.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/evidencija%20primljenih%20materijala%20u%20skladi%C5%A1te%20MENAD%C5%BDER.png)
+
+[![opis slike](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/STATISTIKA.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/STATISTIKA.png)
+
+[![opis slike](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/POPIS%20REZERVACIJA.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/POPIS%20REZERVACIJA.png)
+
+[![opis slike](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/NOVA%20TRANSAKCIJA.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/NOVA%20TRANSAKCIJA.png)
+
+[![opis slike](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/NOVA%20REZERVACIJA.png)](https://github.com/foivz/pi2024-zadace-aadzaga22/blob/1c6331f72552c38a8c7e581885fe9c4587d6a1a1/Documentation/NOVA%20REZERVACIJA.png)
