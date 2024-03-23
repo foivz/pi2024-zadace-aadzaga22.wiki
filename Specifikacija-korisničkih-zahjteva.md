@@ -10,7 +10,7 @@ Softver će se baviti problematikom učinkovitog upravljanja recikliranjem i kap
 *  Generiranje detaljnih izvještaja 
 *  Upozoravanje kada materijal padne ispod kritičnog stanja zaliha (vidi Tablica 1)
 
-Materijal | Kapacitet skladišta (kg) | Kritično stanje (postotak kapaciteta)
+Materijal|Kapacitet skladišta (kg)|Kritično stanje (postotak kapaciteta)
 -|-|-|-
 Papir|2000|20%
 Plastika|3000|15%
