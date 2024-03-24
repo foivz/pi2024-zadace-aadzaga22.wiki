@@ -17,7 +17,7 @@ Plastika|3000|15%
 Staklo|2500|10%
 Metal|1500|5%
 
-_Tablica 1._ 
+_Tablica 1. Kritična stanja zaliha u odnosu na kapacitet skladišta_ 
 
 ## 1.3.	Definicije, akronimi i skraćenice
 * **„EcoRecycle Manager“** - Naziv softverskog rješenja za upravljanje recikliranjem i kapacitetima skladišta, namijenjenog centrima za recikliranje u gradu Varaždinu
