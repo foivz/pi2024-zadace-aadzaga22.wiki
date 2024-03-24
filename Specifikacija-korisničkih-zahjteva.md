@@ -103,7 +103,7 @@ Nema potrebe za elaboracijom dodatnih aspekata.
 | Identifikator | FZ-6 |
 | --- | --- |
 | **Zahtjev** | Sustav će omogućiti kreiranje novih transakcija  |
-| **Obrazloženje** | Transakcija može biti ili kupovina materijala ili rezervacija. Neophodno je dodati ovu funkcionalnost kako bi sustav evidencije skladišta bio u potpunosti funkcional. |
+| **Obrazloženje** | Transakcija može biti ili kupovina materijala ili rezervacija. Neophodno je dodati ovu funkcionalnost kako bi sustav evidencije skladišta bio u potpunosti funkcionalan. |
 | **Način provjere** | Na sučelju “Evidencija primljenih materijala u skladištu” postoji kartica “Nova transakcija”, klikom na nju otvara se poseban prozor koji prikazuje podatke koje zaposlenik mora unesti kako bi dodao novu transakciju.    |
 | **Prioritet [1-5]** | 1 |
 | **Izvor/Porijeklo** | Grad Varaždin |
